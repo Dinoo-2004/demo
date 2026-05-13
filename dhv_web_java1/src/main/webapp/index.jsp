@@ -3,6 +3,21 @@
     <head>
         <meta charset="utf-8">
         <title>San Joaquin Valley Town Hall</title>
+        <style>
+            body {
+                background-color: #facd8a;
+            }
+            h1 {
+                color: #363636;
+            }
+            h2{
+                font-style: italic;
+                border-bottom: 3px solid #ef9c00;
+            }
+            ul {
+                    list-style-type: square;
+                }
+        </style>
     </head>
     <body>
         <h1>San Joaquin Valley Town Hall</h1>
@@ -12,16 +27,3 @@
 
     </body>
 </html>
-body {
-    background - color : #FACD8A;
-}
-h1 {
-    color : #363636
-}
-h2{
-    font-style: italic;
-    border-bottem: 3px solid #EF9C00;
-}
-ul{
-    list-style-type: square;
-}
